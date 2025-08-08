@@ -11,3 +11,8 @@ REgistrar productos, modificar y eliminar
 Registro de ventas
 
 Este proyecto puede servir tanto como una herramienta práctica para el aprendizaje de Python, como una base para desarrollos más avanzados que incluyan bases de datos relacionales, interfaces gráficas o conexión web.
+
+integrantes :
+JESSICA RAMIREZ USCAMAYTA
+EVELINA CARHUA TRINIDAD
+JENNY SUMARAN LINO
